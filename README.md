@@ -1,2 +1,15 @@
 # Manuel_Maracas_Code
-Código de ARDUINO-IDE para servomotores
+Código para controlar servomotores de robot Manuel Maracas
+Autores: Adrian Lameda, Mauricio Melendez
+WRO Venezuela
+Coach: María Zavala
+Asesor IA: Ing. Fernando Molleja
+Equipo: DICO-MM
+
+ Consideraciones
+
+ Instalar librería Adafruit_PWMServoDriver.h para controlar los servomotores mediante la PCA9685
+
+ Academia Discover Learning Center Carora Estado Lara Venezuela
+
+ Todos los derechos reservados 2026
