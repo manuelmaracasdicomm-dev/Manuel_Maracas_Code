@@ -1,4 +1,5 @@
 # Manuel_Maracas_Code
+<img width="2000" height="2000" alt="Logo Manuel Maracas" src="https://github.com/user-attachments/assets/a20c8f93-4b01-482d-b99b-7311e03afa0d" />
 Código para controlar servomotores de robot Manuel Maracas
 Autores: Adrian Lameda, Mauricio Melendez
 WRO Venezuela
